@@ -1,0 +1,1031 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.logo a{
+    color: rgb(56, 14, 14);
+    font-weight: bold;
+}
+
+a{
+    text-decoration: none;
+}
+
+.nav{
+    width: 40%;
+}
+
+.ul {
+    display: flex;
+    justify-content: space-around;
+}
+
+.li{
+    list-style: none;
+    font-size: 30px;
+}
+
+.li a{
+    color: white;
+}
+
+.saveurs{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 60px 10px;
+}
+
+h1{
+    width: 70%;
+    font-size: 60px;
+    padding-top: 55px;
+    color: white;
+}
+
+.paragraphe_saveur{
+    font-size: 40px;
+    color: white;
+}
+
+.input{
+    padding: 10px 15px;
+    font-size: 20px;
+    background-color: rgb(56, 14, 14);
+    color: white;
+    border: none;
+    border-radius: 30px;
+}
+
+.input:hover{
+    border: 2px solid rgb(56, 14, 14);
+    background-color: transparent;
+    color: white;
+}
+
+.saveurs_du_benin{
+    background: url(image/accueil.jpg);
+    background-position: center;
+}
+
+.Les_plat{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 70vh;
+    gap: 5px;
+}
+
+.image{
+    width: 100%;
+    height: 290px;
+}
+
+.menu{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    box-shadow: 0px 0px 4px rgb(17, 17, 17);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.menu:hover{
+    box-shadow: 0px 0px 10px rgba(56, 14, 14,0.9);
+    transform: translateY(-5px);
+}
+
+img{
+    width: 100%;
+    height: 100%;
+}
+
+h3{
+    color: rgb(56, 14, 14);
+    padding-left: 5px;
+}
+
+h2{
+    text-align: center;
+    color: rgb(56, 14, 14);
+    font-size: 50px;
+    margin-top: 30px;
+}
+
+.paragraphe_saveurs{
+    font-size: 25px;
+}
+
+.paragraphe_menu{
+    padding-left: 5px;
+}
+
+.prix{
+    padding-left: 5px;
+    display: flex;
+    gap: 20px;
+    padding-bottom: 10px;
+    align-items: center;
+}
+
+.input_menu{
+    padding: 5px 15px;
+    border-radius: 30px;
+    border: none;
+    background-color:  rgb(56, 14, 14);
+    color: white;
+    font-size: 20px;
+}
+
+.input_menu:hover{
+    border: 2px solid rgb(56, 14, 14);
+    background-color: transparent;
+    color: rgb(56, 14, 14);
+}
+
+.plats{
+    display: flex;
+    height: 100%;
+    gap: 10px;
+    padding: 13px;
+}
+
+.formulaire{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 80px;
+}
+
+.formulaire1{
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.formulaire_inscription{
+    width: 40%;
+    box-shadow: 0px 0px 4px rgb(124, 123, 123);
+    border-radius: 10px;
+}
+
+.div{
+    display: flex;
+    flex-direction: column;
+}
+
+.input_form{
+    padding: 7px;
+    border-radius: 5px;
+    background-color:#A76E41 ;
+    border: none;
+    outline: none;
+}
+
+textarea{
+    padding: 10%;
+    border-radius: 5px;
+    background-color:#A76E41 ;
+    outline: none;
+}
+
+label{
+    font-size: 20px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+
+.input_reserve{
+    padding: 10px 30px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    background-color: rgb(56, 14, 14);
+}
+
+.reserve{
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.image_droite{
+    width: 50%;
+    height: 60%;
+}
+
+.image_reservation{
+    border-radius: 10px;
+    position: relative;
+    top: 50px;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px; 
+    background-color:  rgb(56, 14, 14);
+}
+
+.fin_droite{
+    font-size: 25px;
+    color: white;
+}
+
+li{
+    list-style: none;
+    font-size: 30px;
+}
+
+li a{
+    color: white;
+}
+
+li a:hover{
+    color: rgb(56, 14, 14);
+}
+
+@media (width:1083px) {
+    .prix{
+        font-size: 15px;
+    }
+
+    .input_menu{
+        font-size: 10px;
+    }
+
+    .paragraphe_menu{
+        font-size: 15px;
+    }
+}
+
+@media (width:1081px) {
+    .prix{
+        font-size: 15px;
+    }
+
+    .input_menu{
+        font-size: 10px;
+    }
+
+    .paragraphe_menu{
+        font-size: 15px;
+    }
+}
+
+@media (width:1054px) {
+    .prix{
+        font-size: 15px;
+    }
+
+    .input_menu{
+        font-size: 10px;
+    }
+
+    .paragraphe_menu{
+        font-size: 15px;
+    }
+}
+
+@media (width:999px) {
+    .prix{
+        font-size: 15px;
+    }
+
+    .input_menu{
+        font-size: 10px;
+    }
+
+    .paragraphe_menu{
+        font-size: 15px;
+    }
+
+    li a{
+        font-size: 20px;
+    }
+
+    .fin_droite{
+        font-size: 20px;
+    }
+
+    .h3_igname{
+        font-size: 17px;
+    }
+}
+
+@media (width:677px) {
+    .prix{
+        font-size: 15px;
+    }
+
+    .input_menu{
+        font-size: 10px;
+    }
+
+    .paragraphe_menu{
+        font-size: 15px;
+    }
+
+    li a{
+        font-size: 20px;
+    }
+
+    .fin_droite{
+        font-size: 20px;
+    }
+
+    .h3_igname{
+        font-size: 17px;
+    }
+
+    .plats{
+        flex-direction: column;
+        height: 100%;
+    }
+}
+
+@media (width:312px) {
+    .logo{
+        font-size: 10px;
+    }
+
+    li a{
+        font-size: 10px;
+    }
+
+    h1{
+        font-size: 33px;
+        width: 100%;
+    }
+
+    .paragraphe_saveur{
+        width: 100%;
+        font-size: 35px;
+    }
+
+    .input{
+        font-size: 15px;
+    }
+
+    h2{
+        font-size: 33px;
+    }
+
+    .paragraphe_saveurs{
+        width: 100%;
+        font-size: 15px;
+        padding: 0px 10px;
+    }
+
+    .input_menu{
+        font-size: 10px;
+        width: 70%;
+        
+    }
+
+    .paragraphe_menu{
+        font-size: 15px;
+    }
+
+    .fin_droite{
+        font-size: 10px;
+    }
+    
+    .prix{
+        font-size: 15px;
+    }
+
+    .formulaire1{
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .formulaire_inscription{
+        width: 100%;
+    }
+
+    .image_droite{
+        width: 100%;
+    }
+
+    .image_reservation{
+        position: relative;
+        top: 10px;
+    }
+
+    .plats{
+        flex-direction: column;
+    }
+}
+
+@media (width:375px) {
+    .logo{
+        font-size: 10px;
+    }
+
+    li a{
+        font-size: 10px;
+    }
+
+    h1{
+        font-size: 33px;
+        width: 100%;
+    }
+
+    .paragraphe_saveur{
+        width: 100%;
+        font-size: 35px;
+    }
+
+    .input{
+        font-size: 15px;
+    }
+
+    h2{
+        font-size: 33px;
+    }
+
+    .paragraphe_saveurs{
+        width: 100%;
+        font-size: 15px;
+        padding: 0px 10px;
+    }
+
+    .input_menu{
+        font-size: 10px;
+        width: 70%;
+        
+    }
+
+    .paragraphe_menu{
+        font-size: 15px;
+    }
+
+    .fin_droite{
+        font-size: 10px;
+    }
+    
+    .prix{
+        font-size: 15px;
+    }
+
+    .formulaire1{
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .formulaire_inscription{
+        width: 100%;
+    }
+
+    .image_droite{
+        width: 100%;
+    }
+
+    .image_reservation{
+        position: relative;
+        top: 10px;
+    }
+
+    .plats{
+        flex-direction: column;
+    }
+}
+
+@media (width:393px) {
+    .logo{
+        font-size: 10px;
+    }
+
+    li a{
+        font-size: 10px;
+    }
+
+    h1{
+        font-size: 33px;
+        width: 100%;
+    }
+
+    .paragraphe_saveur{
+        width: 100%;
+        font-size: 35px;
+    }
+
+    .input{
+        font-size: 15px;
+    }
+
+    h2{
+        font-size: 33px;
+    }
+
+    .paragraphe_saveurs{
+        width: 100%;
+        font-size: 15px;
+        padding: 0px 10px;
+    }
+
+    .input_menu{
+        font-size: 10px;
+        width: 70%;
+        
+    }
+
+    .paragraphe_menu{
+        font-size: 15px;
+    }
+
+    .fin_droite{
+        font-size: 10px;
+    }
+    
+    .prix{
+        font-size: 15px;
+    }
+
+    .formulaire1{
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .formulaire_inscription{
+        width: 100%;
+    }
+
+    .image_droite{
+        width: 100%;
+    }
+
+    .image_reservation{
+        position: relative;
+        top: 10px;
+    }
+
+    .plats{
+        flex-direction: column;
+    }
+}
+
+@media (width:440px) {
+    .logo{
+        font-size: 10px;
+    }
+
+    li a{
+        font-size: 10px;
+    }
+
+    h1{
+        font-size: 33px;
+        width: 100%;
+    }
+
+    .paragraphe_saveur{
+        width: 100%;
+        font-size: 35px;
+    }
+
+    .input{
+        font-size: 15px;
+    }
+
+    h2{
+        font-size: 33px;
+    }
+
+    .paragraphe_saveurs{
+        width: 100%;
+        font-size: 15px;
+        padding: 0px 10px;
+    }
+
+    .input_menu{
+        font-size: 10px;
+        width: 70%;
+        
+    }
+
+    .paragraphe_menu{
+        font-size: 15px;
+    }
+
+    .fin_droite{
+        font-size: 10px;
+    }
+    
+    .prix{
+        font-size: 15px;
+    }
+
+    .formulaire1{
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .formulaire_inscription{
+        width: 100%;
+    }
+
+    .image_droite{
+        width: 100%;
+    }
+
+    .image_reservation{
+        position: relative;
+        top: 10px;
+    }
+
+    .plats{
+        flex-direction: column;
+    }
+}
+
+@media (width:412px) {
+    .logo{
+        font-size: 10px;
+    }
+
+    li a{
+        font-size: 10px;
+    }
+
+    h1{
+        font-size: 33px;
+        width: 100%;
+    }
+
+    .paragraphe_saveur{
+        width: 100%;
+        font-size: 35px;
+    }
+
+    .input{
+        font-size: 15px;
+    }
+
+    h2{
+        font-size: 33px;
+    }
+
+    .paragraphe_saveurs{
+        width: 100%;
+        font-size: 15px;
+        padding: 0px 10px;
+    }
+
+    .input_menu{
+        font-size: 10px;
+        width: 70%;
+        
+    }
+
+    .paragraphe_menu{
+        font-size: 15px;
+    }
+
+    .fin_droite{
+        font-size: 10px;
+    }
+    
+    .prix{
+        font-size: 15px;
+    }
+
+    .formulaire1{
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .formulaire_inscription{
+        width: 100%;
+    }
+
+    .image_droite{
+        width: 100%;
+    }
+
+    .image_reservation{
+        position: relative;
+        top: 10px;
+    }
+
+    .plats{
+        flex-direction: column;
+    }
+}
+
+@media (width:427px) {
+    .logo{
+        font-size: 10px;
+    }
+
+    li a{
+        font-size: 10px;
+    }
+
+    h1{
+        font-size: 33px;
+        width: 100%;
+    }
+
+    .paragraphe_saveur{
+        width: 100%;
+        font-size: 35px;
+    }
+
+    .input{
+        font-size: 15px;
+    }
+
+    h2{
+        font-size: 33px;
+    }
+
+    .paragraphe_saveurs{
+        width: 100%;
+        font-size: 15px;
+        padding: 0px 10px;
+    }
+
+    .input_menu{
+        font-size: 10px;
+        width: 70%;
+        
+    }
+
+    .paragraphe_menu{
+        font-size: 15px;
+    }
+
+    .fin_droite{
+        font-size: 10px;
+    }
+    
+    .prix{
+        font-size: 15px;
+    }
+
+    .formulaire1{
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .formulaire_inscription{
+        width: 100%;
+    }
+
+    .image_droite{
+        width: 100%;
+    }
+
+    .image_reservation{
+        position: relative;
+        top: 10px;
+    }
+
+    .plats{
+        flex-direction: column;
+    }
+}
+
+
+@media (width:360px) {
+    .logo{
+        font-size: 10px;
+    }
+
+    li a{
+        font-size: 10px;
+    }
+
+    h1{
+        font-size: 33px;
+        width: 100%;
+    }
+
+    .paragraphe_saveur{
+        width: 100%;
+        font-size: 35px;
+    }
+
+    .input{
+        font-size: 15px;
+    }
+
+    h2{
+        font-size: 33px;
+    }
+
+    .paragraphe_saveurs{
+        width: 100%;
+        font-size: 15px;
+        padding: 0px 10px;
+    }
+
+    .input_menu{
+        font-size: 10px;
+        width: 70%;
+        
+    }
+
+    .paragraphe_menu{
+        font-size: 15px;
+    }
+
+    .fin_droite{
+        font-size: 10px;
+    }
+    
+    .prix{
+        font-size: 15px;
+    }
+
+    .formulaire1{
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .formulaire_inscription{
+        width: 100%;
+    }
+
+    .image_droite{
+        width: 100%;
+    }
+
+    .image_reservation{
+        position: relative;
+        top: 10px;
+    }
+
+    .plats{
+        flex-direction: column;
+    }
+}
+
+@media (width:768px) {
+    .logo{
+        font-size: 25px;
+    }
+
+    li a{
+        font-size: 10px;
+    }
+
+    h1{
+        font-size: 33px;
+        width: 100%;
+    }
+
+    .paragraphe_saveur{
+        width: 100%;
+        font-size: 35px;
+    }
+
+    .input{
+        font-size: 15px;
+    }
+
+    h2{
+        font-size: 33px;
+    }
+
+    .paragraphe_saveurs{
+        width: 100%;
+        font-size: 25px;
+        padding: 0px 10px;
+    }
+
+    .input_menu{
+        font-size: 10px;
+        width: 70%;
+        
+    }
+
+    .paragraphe_menu{
+        font-size: 20px;
+    }
+
+    .fin_droite{
+        font-size: 10px;
+    }
+    
+    .prix{
+        font-size: 15px;
+    }
+
+    .formulaire1{
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .formulaire_inscription{
+        width: 100%;
+    }
+
+    .image_droite{
+        width: 100%;
+    }
+
+    .image_reservation{
+        position: relative;
+        top: 10px;
+    }
+
+    .plats{
+        flex-direction: column;
+    }
+}
+
+@media (width:960px) {
+    .logo{
+        font-size: 25px;
+    }
+
+    li a{
+        font-size: 20px;
+    }
+
+    h1{
+        font-size: 33px;
+        width: 100%;
+    }
+
+    .paragraphe_saveur{
+        width: 100%;
+        font-size: 35px;
+    }
+
+    .input{
+        font-size: 15px;
+    }
+
+    h2{
+        font-size: 33px;
+    }
+
+    .paragraphe_saveurs{
+        width: 100%;
+        font-size: 25px;
+        padding: 0px 10px;
+    }
+
+    .input_menu{
+        font-size: 10px;
+        width: 70%;
+        
+    }
+
+    .paragraphe_menu{
+        font-size: 20px;
+    }
+
+    .fin_droite{
+        font-size: 10px;
+    }
+    
+    .prix{
+        font-size: 15px;
+    }
+
+    .formulaire1{
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .formulaire_inscription{
+        width: 100%;
+    }
+
+    .image_droite{
+        width: 100%;
+    }
+
+    .image_reservation{
+        position: relative;
+        top: 10px;
+    }
+
+    .plats{
+        flex-direction: column;
+    }
+}
